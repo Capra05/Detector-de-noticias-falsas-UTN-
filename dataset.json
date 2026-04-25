@@ -1,0 +1,1010 @@
+[
+    {
+        "texto": "El Banco Central publicó el informe trimestral con datos verificados por auditores independientes.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Científicos de la universidad confirmaron mediante estudios clínicos controlados la eficacia del tratamiento.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El gobierno presentó el presupuesto ante el Congreso detallando partidas y fuentes de financiamiento.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El informe oficial reveló que la economía creció un tres por ciento en el último trimestre según datos preliminares.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Investigadores publicaron en revista científica sus hallazgos sobre biodiversidad en la región patagónica.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El tribunal dictó sentencia basándose en pruebas documentales presentadas durante el juicio oral.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El índice de inflación mensual registró una baja respecto al mes anterior según el informe oficial.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La selección nacional consiguió la victoria en la final del torneo disputado este domingo.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Nuevas medidas de seguridad vial fueron anunciadas para reducir el nivel de accidentes en las rutas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Un equipo de astrónomos descubrió un nuevo exoplaneta habitable a varios años luz de la Tierra.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El ministerio de salud iniciará la campaña de vacunación antigripal la próxima semana.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Exportaciones de trigo y soja alcanzaron niveles récord durante el último semestre del año.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El desempleo disminuyó un punto porcentual en el tercer trimestre según las estadísticas recientes.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La universidad nacional inauguró un nuevo laboratorio de investigación para ciencias aplicadas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Empresas del sector tecnológico reportaron un incremento en sus ganancias anuales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Acuerdo bilateral firmado entre ambas naciones para fortalecer el comercio regional.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La construcción del nuevo hospital finalizará en diciembre según confirmaron autoridades locales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El servicio meteorológico advierte sobre tormentas intensas e inundaciones para la zona centro.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Descubren restos arqueológicos de una antigua civilización durante las excavaciones en la provincia.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La inflación acumulada anual se sitúa en torno al treinta por ciento según los indicadores económicos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El precio del petróleo experimentó una leve caída en los mercados internacionales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El sindicato de transportistas llegó a un acuerdo salarial tras varias semanas de negociaciones.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Una startup local desarrolló una aplicación móvil para mejorar el reciclaje en las ciudades.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se registraron nevadas históricas en la cordillera promoviendo la actividad turística.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El congreso aprobó la nueva ley de protección ambiental con amplio consenso.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Expertos recomiendan una dieta balanceada y ejercicio regular para prevenir enfermedades cardiovasculares.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Médicos no quieren que sepas este remedio milagroso que cura el cáncer en tres días con agua y limón.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El gobierno planea implantar chips en vacunas para controlar la mente de los ciudadanos según fuentes anónimas.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos ocultan pruebas de que la tierra es plana las fotos satelitales son manipuladas.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Bebida que venden en supermercados causa ceguera las grandes farmacéuticas pagan millones para silenciarlo.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Revelan que poderosa élite mundial usa veneno en alimentos para reducir la población comparte antes de que lo borren.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Sustancia secreta en refrescos adormece el cerebro y hace a las personas obedientes las corporaciones lo ocultan.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Exclusivo: Revelan que la luna es en realidad una nave espacial alienígena camuflada.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Un conocido millonario confesó que los humanos somos una simulación de computadora.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos están aterrorizados: un simple té de ajo y miel cura todas las enfermedades incurables.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Antenas de telefonía causan virus mortales y el gobierno lo oculta al público general.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El fin del mundo ocurrirá este viernes debido al choque de un planeta negro desconocido.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Bebida energética popular está hecha con químicos que borran la memoria y causan sumisión.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Hombre sobrevive veinte años sin comer solo absorbiendo la energía del sol mediante meditación profunda.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Gobiernos mundiales planean apagar internet el mes que viene para instaurar el nuevo orden.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Tomar café con sal elimina la necesidad de dormir y multiplica la inteligencia de los niños.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Viajero del tiempo del año 2050 advierte sobre una invasión de robots inminente.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Famoso actor resultó ser un reptiliano que cambia de forma y gobernará el mundo en las sombras.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El agua embotellada incluye microchips líquidos para rastrear nuestra ubicación en tiempo real.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos locos reviven a un dinosaurio en un laboratorio secreto debajo de la antártida.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Comer tierra todos los días previene el envejecimiento y te hace vivir más de cien años.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El famoso volcán no hizo erupción, fue una explosión controlada para ocultar un meteorito.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Revelación impactante: los gatos en realidad son espías enviados por una raza de otro sistema solar.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Siete gotas de lavandina diluida purifican la sangre y otorgan inmunidad absoluta frente a todo mal.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El terremoto fue provocado artificialmente por una máquina para destruir los documentos secretos.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Las nubes son creadas por máquinas gigantes para tapar la existencia de un segundo sol.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Mítico monstruo marino captura barcos de carga y las autoridades censuran todas las fotografías.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El ministerio de educación de la nación presentó un proyecto de ley para promover la investigación universitaria y garantizar mayor financiamiento para los laboratorios de ciencias exactas y naturales en todas las provincias.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El equipo local se consagró campeón del torneo apertura luego de vencer a su eterno rival en un partido sumamente ajustado que terminó yendo al alargue y definiéndose por la mínima diferencia.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Un consorcio internacional de científicos asegura haber logrado un avance fundamental en la creación de baterías de estado sólido, permitiendo así a los vehículos eléctricos duplicar su autonomía teórica sin incrementar excesivamente el peso.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La tasa de inflación correspondiente al último bimestre del año en curso registró una caída en comparación interanual, impulsada fuertemente por la reducción brusca de los principales precios controlados de la canasta básica y los combustibles.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El congreso aprobó en la cámara de diputados un paquete de reformas para agilizar el sistema judicial y reducir considerablemente el atraso crónico que padecen los tribunales civiles y comerciales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Investigadores de todo el mundo confirmaron que la temperatura media global de la superficie subió nuevamente batiendo marcas extremas históricas por cuarto año consecutivo, según el seguimiento de la agencia climática de las Naciones Unidas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La agencia espacial lanzó su más reciente cohete con una tripulación de tres astronautas, sumando a la estación un laboratorio experimental clave para desarrollar cultivos vegetales adaptados a ecosistemas de nula gravedad.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El índice de empleo formal registró una recuperación leve tras las medidas impulsadas por el gobierno con respecto a los subsidios e incentivos de contratación para pequeñas y medianas empresas de todo el país.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Reunión cumbre entre primeros ministros resultó en la firma de un acuerdo arancelario que reducirá considerablemente los grandes impuestos de importación para bienes de sector tecnológico y vehículos amigables con el medio ambiente.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se confirmaron finalmente aumentos tarifarios que entrarán en vigencia a partir del primer día del próximo mes afectando especialmente a todos los usuarios de alto consumo de la red de energía eléctrica domiciliaria en la capital.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El producto interno bruto repuntó levemente en el tercer cuatrimestre.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Las acciones de las principales compañías de comercio electrónico sufrieron una fuerte contracción en sus valores bursátiles.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El fondo de inversión ratificó su meta macroeconómica para el programa de estabilización.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Los bonos de deuda local cerraron con rendimientos positivos luego de largas liquidaciones registradas en meses previos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La producción industrial metalmecánica aumentó un tres por ciento impulsada por exportaciones en expansión a países de Europa y del Norte de África.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Apertura del nuevo parque industrial en los suburbios de la ciudad que generaría cientos de puestos laborales administrativos e ingenieriles para el sistema productivo metropolitano.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Exportadores de cítricos y frutas redondearon un gran semestre debido a las enormes cosechas obtenidas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Especialistas económicos estiman un rebote del nivel productivo industrial de corto plazo en caso de estabilizarse la moneda.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Entidades financieras anunciaron menores tasas de interés vigentes para grandes créditos a emprendedores tecnológicos y desarrolladores urbanos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Supermercados y proveedores alimenticios acordaron fijar un estricto congelamiento de precios por tres semanas de vigencia tras la intervención gubernamental.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Una colaboración de expertos médicos e ingenieros desarrolló un dispositivo portátil que evalúa constantemente el ritmo cardíaco advirtiendo inmediatamente signos prematuros de fallas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Resultados promisorios publicados sobre la reciente vacuna de fase sintética contra la dolencia parasitaria demuestran eficiencia muy alentadora en su principal grupo de pacientes control.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Exploradores que investigaban los mares profundos descubrieron restos prehistóricos fósiles que revelan la existencia de peces carroñeros extremadamente grandes nunca vistos en los océanos preantárticos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Lanzan nueva actualización de seguridad masiva para proteger equipos telefónicos previniendo secuestros digitales mediante brechas imprevistas del sistema de autenticación de red.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Científicos galardonados descubren método sustentable rápido para filtrar eficazmente plástico desechado usando diminutos hongos devoradores provenientes del Amazonas salvaje.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Ensayos astronómicos modernos concluyen definitivamente el nacimiento veloz de estrellas gigantes producidas por colisiones directas de dos densas enanas blancas vecinas en una nebulosa cercana.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Inauguraron la represa y puente hidroeléctrico más importante de las décadas recientes suministrando energía vital a las ciudades y campos colindantes de ambas costas provinciales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Publican mapas tridimensionales espectaculares elaborados con tecnologías satelitales complejas delineando los bosques que siguen manteniéndose en buen estado y aquellos amenazados por la agricultura irracional.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Hospital pediátrico consigue la hazaña histórica del primer y más exitoso trasplante quíntuple en un joven con anomalías cardíacas originarias salvándole milagrosamente la vida.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Expertos en inteligencia artificial alertaron respecto al sesgo cognitivo discriminatorio del nuevo analizador de recursos humanos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "La huelga de trabajadores de subterráneos quedó definitivamente suspendida posibilitando el funcionamiento normal durante las primeras horas matutinas gracias al arribo de acuerdos superadores.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Gobernadores provincianos rechazaron tajantemente toda medida propuesta de restricción por el avance de las medidas centralistas pidiendo respeto absoluto hacia sus políticas e independencias jurídicas locales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Multas severísimas comenzarán aplicarse sobre las empresas que se nieguen a separar y administrar correctamente todos sus vertidos tóxicos arrojados cerca de las principales fuentes fluviales urbanizadas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Ministro de seguridad anunció la compra de mil radiopatrullas e incorporación de drones inteligentes preventivos en pos de brindar protección ciudadana efectiva logrando patrullar toda la región limítrofe por aire.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Las manifestaciones y los movimientos civiles reclamando por mayor participación igualitaria llenaron completamente las calles centrales ocasionando cortes pronunciados de importantes autopistas durante varias horas seguidas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El poder ejecutivo nacional ratificó una extensa cooperación con una gigantesca red europea asegurando amplias becas de intercambio internacional gratuitas de postgrados posibilitando el avance intelectual continuo.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Senado debatió intensamente nuevas y controversiales normativas orientadas a proteger estrictamente los alquileres inmobiliarios prohibiendo contratos menores de varios años asegurando estabilidad de vivienda para inquilinos metropolitanos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Asamblea constituyente culminó exitosamente el nuevo y renovado borrador constitucional que reestructuraría todas las relaciones y normativas básicas de administración social del estado si llegara a aprobarse popularmente.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Encuestas arrojan valores enormemente parejos y estrechos entre ambas propuestas en disputa anticipando unos comicios nacionales fuertemente reñidos rumbo al balotaje próximo.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Defensa civil organizó evacuaciones velocísimas precautorias en la cordillera por posible derrumbe de gigantescas capas glaciares amenazando gravemente los valles y a la población de sus laderas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El talentoso corredor se apoderó de otro premio olímpico dorado destruyendo su propio límite y estableciendo registros cronometrados verdaderamente históricos sobre toda la pista principal atlética.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Estreno taquillero de los grandes estudios de cine bate el imponente y ambicioso récord mundial durante su rutilante y publicitada primera semana comercial de estreno internacional en todas las salas repletas de ansiosos fans y críticos elogiadores.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Falleció tranquilamente en la comodidad de su domicilio familiar a sus avanzados ochenta y cinco años la venerada cantautora histórica declarada gran figura de la cultura regional dejando tristes lamentos musicales en todo el mundo artístico.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Seleccionador nacional y ex entrenador histórico renuncia en una enorme e incómoda polémica debido al bajo y pobrísimo redimiento técnico sostenido en los tres juegos anteriores frente a rivales considerablemente débiles.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Premio Nobel mundial honorífico atribuido sorpresivamente a escritora muy discreta y poco conocida reconociendo su inmensa pluma dramática de gran calidad y sensibilidad humana frente a los complejos problemas rurales.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Triunfo monumental e inesperado frente al mejor jugador sembrado dejó atónitos y sorprendidos a los presentes periodistas cuando finalizó logrando realizar con mucha exactitud cada revés bajo muchísima presión extrema.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se confirmaron conciertos estelares extraordinarios que incluirán enormes puestas en escenas teatrales con músicos acompañantes masivos con gran orquesta filarmónica local deslumbrando multitudes en estadio principal.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Polémico fallo de árbitro tecnológico causó y derivó violentos reclamos e impugnaciones por la dudosa anulación del gran tanto de empate a pocos y escasos segundos agonizantes obligando la victoria injusta de visita.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Festival y gran certamen cinematográfico galardonó excepcionalmente al metraje menos documentado e independiente en enorme contraste premiándolo bajo la máxima distinción en categoría oficial debido al desgarrador contexto emocional retratado en crudo directo a cámara.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Cese de transmisiones temporario ocasionado por inclemencias climáticas suspendió y forzó reprogramaciones inminentes del espectáculo clausura del grandísimo campeonato obligando el rembolso de centenares de caros boletos a las tribunas superiores descubiertas impidiendo disfrutar el deporte.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El mercado de exportación ganadera se expande.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Análisis determinó falta de presupuesto hospitalario.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Reductores viales logran desacelerar los accidentes interurbanos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Bancos privados deciden reabrir sedes exclusivas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El tránsito se interrumpió sorpresivamente esta mañana gris.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Investigan corrupción severa estructural presunta en contratos públicos.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Sancionadas grandes farmacias distribuidoras por adulteración flagrante contable.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Gana enorme popularidad repentina en juventud la feria literaria principal.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Invierten capital y millones presupuestales arreglando toda la vía del tradicional e importante ferrocarril transportador nacional y tren rural comercial extendiendo frecuencias enormemente útiles que beneficiarán a todas las periferias y pueblitos distantes.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Comienzan tareas complejas reanimación del mercado accionario previendo estabilización económica globalizada.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Nuevo tratado promueve regulaciones contra sobrepesca marítima atlántica salvaguardando extensivamente poblaciones reducidísimas.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Tribunal y máximo juzgado determinaron altísima imposición obligatoria en penalidad antimonopólica sancionando fusiones empresariales de grandes compañías comerciales competidoras perjudiciales para los precios habituales de usuarios afectados duramente por estos acuerdos perjudiciales no autorizados debidamente ni regulados.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Jornada escolar de evaluación extensa reportó amplias problemáticas persistentes sobre entendimiento lógico dificultando el acceso laboral fluido y futuro desarrollo intelectual para la franja de mayor pobreza del gran cinturón periférico.",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 0",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 1",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 2",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 3",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 4",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 5",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 6",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 7",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 8",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 9",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 10",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 11",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 12",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 13",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 14",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Se publicó oficialmente el gran reporte confirmando fehacientemente descubrimientos de yacimientos importantísimos 15",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 0",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 1",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 2",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 3",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 4",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 5",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 6",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 7",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 8",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 9",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 10",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 11",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 12",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 13",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 14",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 15",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El banco confirmó balances de economía favorables del último semestre comercializando productos varios parte 16",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El ministro reafirmó los compromisos asumidos sobre economía e inflación estable el reporte N96",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El ministro reafirmó los compromisos asumidos sobre economía e inflación estable el reporte N97",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El ministro reafirmó los compromisos asumidos sobre economía e inflación estable el reporte N98",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "El ministro reafirmó los compromisos asumidos sobre economía e inflación estable el reporte N99",
+        "etiqueta": "REAL"
+    },
+    {
+        "texto": "Experto revela confidencialmente la escalofriante verdadera causa del insomnio masivo provocado por radiación telepática satelital oculta implementada deliberadamente desde una misteriosa luna artificial alienígena que altera el frágil comportamiento de nuestras profundas mentes.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios misteriosamente invierten capital gigantesco financiando un descomunal y sofisticadísimo arca espacial ultrasecreta debajo de extensas montañas rocosas para protegerse indudablemente de inminentes erupciones solares letales que freirán a la población mundial este próximo enero.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El agua corriente que bebe la población está envenenada minuciosamente y contiene nanobots de obediencia fabricados por siniestros líderes y poderosas sectas oscuras logrando inhibir por completo nuestro despertar mental total y la libertad soberana.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Farmacéuticas prohibieron ocultar los grandes manuales secretos del milenario jugo de hojas cítricas sanadoras demostrando erradicar definitivamente cáncer severo y asma crónica tomándose únicamente dos cucharaditas mezcladas por mes milagrosamente reanimando los organos internos totalmente destrozados.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Viajero del tiempo y astronauta futuro acaba de volver atrapado desde la cuarta dimensión y declara con grandes y detalladas confesiones que en el futuro no tendremos alimentos debido al gran holocausto de robots reptilianos biológicos que clonarán a todos reemplazando nuestras vidas silenciosamente y con tremenda exactitud.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Gobiernos siniestros admitirán accidentalmente durante enorme despiste en la asamblea reservada que crearon la pandemia esparciéndola estratégicamente mediante pájaros biomecánicos controlados por joysticks para obligarnos permanentemente a mantenernos adentro de las sombrías prisiones de hogares mientras remodelaban la tierra redonda a su forma original cónica.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Encontraron impactante cementerio masivo oculto con gigantes prehistóricos de veinte metros que gobernaban nuestra sociedad pero decidieron y exigieron ocultarlo e incendiar y derretir los irrebatibles huesos para que nadie dude ni desafíe seriamente jamás la ridícula e infundada teoría evolucionista que los simios crearon como gran mentira.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Famoso actor confiesa angustiado poseer y ostentar edad eterna porque literalmente tiene ya trescientos siglos y cuenta que consume células de recién nacidos con hierbas de alta pureza vampírica prolongando así impunemente su incalculable vida frente a nuestros asombrados ojos televisivos ciegos y envidiosos de su apabullante y radiante belleza estelar.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El clima cambió mágicamente porque la enorme y poderosa computadora base de nubes antártica gigante fue severamente alterada a causa de un hackeo efectuado directamente desde oscuras y profundísimas selvas subterráneas manipulando lluvias extremas con rayos destructores de energía psicotrónica y modificando todos y cada uno de los fuertes tornados magnéticos terrestres desobedeciendo reglas de física cuántica natural y divina eternamente establecida por grandes sabios del hiperespacio extraterrestre del multiverso fractal cristalino incomprensible.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Adolescente hacker expone alarmante verdad borrada de los super servidores donde se afirma que el verdadero continente americano nunca fue hallado y en su lugar habitamos falsas simulaciones holográficas súper hiperrealistas sostenidas por enormes y tenebrosos cables interdimensionales enchufados a las grandísimas cabezas flotantes cósmicas eternas.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Hojas de pasto picado regenerarían órganos amputados en horas.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos silenciados alertan de espantosos ingredientes letales colocados deliberadamente adentro de aspirinas buscando destruir cerebros en jóvenes inocentes e indefensos disminuyendo sus intelectos progresivamente.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Inyectarse cloro directamente destruye tumores purificando el espíritu eliminando por magia cada maldito patógeno perjudicial que corporaciones oscuras siembran disimuladamente a diario mediante el aire chemtrails venenosos del cielo grisáceo impidiendo sanar profundamente desde el alma celular microscópica misma.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Respirar directamente cerca del potente enrutador de internet produce deformidades en el esqueleto y destruye la moral debido a frecuencias satánicas oscuras controladoras emitidas secretísimamente manipuladas por reyes malvados.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Curandero supremo ancestral demostró indudablemente haber logrado la imposibilidad biológica y grandísima hazaña médica al vivir cien eternos meses nutriendose solo mirando fijamente el sol dorado reiki prohibiendo completamente al intestino alimentase logrando rejuvenecer el cuerpo mortal efímero con enorme eficacia biológica comprobada milagrosamente y verificada por miles pero borrada de redes.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Descifraron audios extraterrestres confirmando horripilante trato galáctico entre políticos millonarios de occidente con monstruosos grises malvados para intercambiar secretamente nuestra energía espiritual en cápsulas raras por oro lunar y tecnologías antigravedad escondidas y sumamente silenciosas ignorando a toda la sufrida y explotada sociedad civil global adormecida hipnóticamente por el flúor engañoso en crema dental venenosa fluorada peligrosa que compramos ciegamente en hipermercados capitalistas destructivos y lavacerebros modernos controlados totalmente desde las grandes sombras inmundas iluminati ancestrales ricas.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El gran yeti de las altas nieves del everest fue brutalmente y ferozmente capturado este gran martes pasado trasladado sigilosamente envuelto en telas gruesísimas protectoras oculto bajo el enorme furgón militar ruso para diseccionarlo con crueldad inhumana extrayendo su inmenso poder térmico alienígena congelador para desarrollar armamento láser helado invencible indetectable a enormes distancias y aniquilar naciones soberanas completas.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La élite planea invadirnos usando clones esféricos falsos alienígenas creando gran psicosis para instituir su aterradora opresión sin protestas impidiéndoles reaccionar obligándolos y subyugando libertades.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Muestran clara y altísima calidad en fotografías ocultas y super protegidas desde enormes y lejanos grandes laboratorios la real base humana funcionando desde siglo pasado en Marte demostrando esclavización de humanos secuestrados en las misteriosas sombras minando inmensa criptomoneda cósmica energética intergaláctica desconocida.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Pantallas emiten microondas imperceptibles reescribiendo y destruyendo recuerdos valiosos implantando mentiras que benefician dictaduras imperios totalitarios globales supremos obligando docilidad instantánea pasiva del cerebro expuesto indefensamente.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Si te conectas el cable del televisor en los zapatos lograrás desintoxicar maravillosamente radiaciones tóxicas y serás super inteligente superdotado recordando absolutamente toda grandísima y extensa memoria infantil pasada y anterior vida espiritual antigua reencarnada indudable maravillosa libre de sufrimientos vanos emocionales oscuros o vacíos.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Temblores sísmicos no son tectónicos sino excavadoras titánicas interterrestres preparando abismos colosales subterráneos donde nos encarcelarán masivamente arrojándonos sin piedad.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "El horóscopo cuántico y ancestral comprobó irrebatiblemente e indudablemente la rotunda y clara falsedad y carencia fundacional astrofísica astronómica de enormes estrellas apagadas confirmando plenamente y gloriosamente ser todas de gigantes bombillas eléctricas colgadas cuidadosamente y pintadas encendidas por poderosísimos ángeles custodios estéticos engañosos cósmicos etéreos dimensionales que disfrutan observar engañarnos siempre de nosotros todos riéndose grandemente divinamente cada insomnio estrellado brillante falso nocturno del hermoso telón de firmamento y velo del gran ojo único observador creador misterioso en una burbuja.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Gato de gran influencer comenzó a modular lenguaje claro y perfecto revelándole al mundo que todas nuestras maravillosas adoradas y tiernas mascotas en extremo observadoras son enormes drones peludos camuflados con misiones espías precisas de alienígenas supremos del inmenso y lejano norte interplanetario observando recabando información de los humanos pacíficamente aguardando el grandísimo ataque definitivo inminente ineludible pronto despiadado cruel devorador destructor de ciudades.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Médicos oscuros desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para exterminarnos pronto. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente construyen soles falsos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Científicos desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para silenciar la gran verdad innegable. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente alteran climas con radiación espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Billonarios desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente ocultan curas mágicas espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Extraterrestres desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador para crear siervos eternos. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador porque somos granja prisión humana de ovnis gigantescos en la oscuridad. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "Iluminatis desesperadamente descubiertos in fraganti velozmente generan terremotos robóticos espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    },
+    {
+        "texto": "La elite mundial desesperadamente descubiertos in fraganti velozmente implantan chips de mente espantosamente manipulando frecuencias prohibidas oscuras horribles e indetectables con antenas gigantes poderosísimas secretas interdimensionales ocultísimas bajo del agua en gran secreto misterioso aterrador borrando todo rastro dimensional. Despierta ya.",
+        "etiqueta": "FAKE"
+    }
+]

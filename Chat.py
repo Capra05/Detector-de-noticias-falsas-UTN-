@@ -1,93 +1,68 @@
-# =============================================================
-#  Paso 3 – Probabilidades con Suavizado de Laplace
-#
-#  Fórmula:
-#           count(palabra, clase) + α
-#  P(p|c) = ─────────────────────────
-#            count(clase) + α · |V|
-#
-#  count(palabra, clase) → veces que aparece en esa clase
-#  count(clase)          → total de palabras en esa clase
-#  α                     → parámetro de suavizado (usamos 1)
-#  |V|                   → tamaño del vocabulario total
-# =============================================================
-
 import re
 import math
+import json
+import os
 from collections import Counter
 
+# ── CARGA DE DATOS ────────────────────────────────────────
+
+def cargar_datos(ruta_archivo: str) -> list:
+    if not os.path.exists(ruta_archivo):
+        return []
+    with open(ruta_archivo, 'r', encoding='utf-8') as f:
+        datos = json.load(f)
+    return [(item["texto"], item["etiqueta"]) for item in datos]
+
 # ── PASO 1: tokenizar ─────────────────────────────────────
+
+STOPWORDS = {"el", "la", "los", "las", "un", "una", "unos", "unas", "y", "o", "u", "e", "ni",
+             "a", "ante", "bajo", "cabe", "con", "contra", "de", "desde", "en", "entre",
+             "hacia", "hasta", "para", "por", "segun", "según", "sin", "so", "sobre", "tras",
+             "que", "al", "del", "es", "son", "se", "su", "sus", "lo", "como", "mas", "más"}
 
 def tokenizar(texto: str) -> tuple:
     texto = texto.lower()
     texto = re.sub(r"[^a-záéíóúüñ\s]", "", texto)
-    return tuple(texto.split())
-
+    palabras = texto.split()
+    return tuple(p for p in palabras if p not in STOPWORDS)
 
 # ── PASO 2: entrenar ──────────────────────────────────────
-
-noticias_entrenamiento = [
-    ("El Banco Central publicó el informe trimestral con datos verificados "
-     "por auditores independientes.", "REAL"),
-    ("Científicos de la universidad confirmaron mediante estudios clínicos "
-     "controlados la eficacia del tratamiento.", "REAL"),
-    ("El gobierno presentó el presupuesto ante el Congreso detallando "
-     "partidas y fuentes de financiamiento.", "REAL"),
-    ("El informe oficial reveló que la economía creció un tres por ciento "
-     "en el último trimestre según datos preliminares.", "REAL"),
-    ("Investigadores publicaron en revista científica sus hallazgos sobre "
-     "biodiversidad en la región patagónica.", "REAL"),
-    ("El tribunal dictó sentencia basándose en pruebas documentales "
-     "presentadas durante el juicio oral.", "REAL"),
-    ("Médicos no quieren que sepas este remedio milagroso que cura "
-     "el cáncer en tres días con agua y limón.", "FAKE"),
-    ("El gobierno planea implantar chips en vacunas para controlar "
-     "la mente de los ciudadanos según fuentes anónimas.", "FAKE"),
-    ("Científicos ocultan pruebas de que la tierra es plana las fotos "
-     "satelitales son manipuladas.", "FAKE"),
-    ("Bebida que venden en supermercados causa ceguera las grandes "
-     "farmacéuticas pagan millones para silenciarlo.", "FAKE"),
-    ("Revelan que poderosa élite mundial usa veneno en alimentos para "
-     "reducir la población comparte antes de que lo borren.", "FAKE"),
-    ("Sustancia secreta en refrescos adormece el cerebro y hace a las "
-     "personas obedientes las corporaciones lo ocultan.", "FAKE"),
-]
 
 def entrenar(noticias: list) -> dict:
     vocab_fake = Counter()
     vocab_real = Counter()
+    doc_fake = 0
+    doc_real = 0
     for texto, etiqueta in noticias:
         tokens = tokenizar(texto)
         if etiqueta == "FAKE":
             vocab_fake.update(tokens)
+            doc_fake += 1
         else:
             vocab_real.update(tokens)
+            doc_real += 1
     vocabulario = set(vocab_fake.keys()) | set(vocab_real.keys())
     return {
         "vocab_fake"  : vocab_fake,
         "vocab_real"  : vocab_real,
         "total_fake"  : sum(vocab_fake.values()),
         "total_real"  : sum(vocab_real.values()),
+        "doc_fake"    : doc_fake,
+        "doc_real"    : doc_real,
+        "doc_total"   : doc_fake + doc_real,
         "vocabulario" : vocabulario,
     }
-
-modelo = entrenar(noticias_entrenamiento)
 
 
 # ── PASO 3: calcular probabilidades con Laplace ───────────
 
-ALPHA = 1   # parámetro de suavizado
+ALPHA = 1  
 
 def prob_laplace(palabra: str, clase: str, modelo: dict) -> float:
-    """
-    Calcula P(palabra | clase) con Suavizado de Laplace.
-
-    P(p|c) = (count(p, c) + α) / (count(c) + α · |V|)
-    """
     vocab_size = len(modelo["vocabulario"])
 
     if clase == "FAKE":
-        conteo_palabra = modelo["vocab_fake"][palabra]   # 0 si no existe
+        conteo_palabra = modelo["vocab_fake"][palabra]  
         conteo_clase   = modelo["total_fake"]
     else:
         conteo_palabra = modelo["vocab_real"][palabra]
@@ -100,80 +75,104 @@ def prob_laplace(palabra: str, clase: str, modelo: dict) -> float:
 
 
 def tabla_probabilidades(modelo: dict) -> list:
-    """
-    Genera la tabla completa: para cada palabra del vocabulario
-    calcula P(palabra|FAKE) y P(palabra|REAL).
-    Devuelve una lista de filas ordenadas por mayor diferencia.
-    """
     filas = []
     for palabra in sorted(modelo["vocabulario"]):
         p_fake = prob_laplace(palabra, "FAKE", modelo)
         p_real = prob_laplace(palabra, "REAL", modelo)
-        diferencia = p_fake - p_real          # positivo → inclina a FAKE
+        diferencia = p_fake - p_real        
         filas.append((palabra, p_fake, p_real, diferencia))
 
-    # Ordenar: primero las más "FAKE", luego las más "REAL"
     filas.sort(key=lambda f: f[3], reverse=True)
     return filas
 
 
-# ── MOSTRAR RESULTADOS ────────────────────────────────────
+# ── PREDICCIÓN GLOBAL ─────────────────────────────────────
 
-tabla = tabla_probabilidades(modelo)
+def predecir_porcentaje(texto: str, modelo: dict) -> tuple:
+    tokens = tokenizar(texto)
+    if not tokens:
+        return 0.5, 0.5, []
 
-vocab_size   = len(modelo["vocabulario"])
-total_fake   = modelo["total_fake"]
-total_real   = modelo["total_real"]
+    prior_fake = math.log(modelo["doc_fake"] / modelo["doc_total"])
+    prior_real = math.log(modelo["doc_real"] / modelo["doc_total"])
 
-print("=" * 68)
-print("  PASO 3 – Probabilidades con Suavizado de Laplace (α = 1)")
-print("=" * 68)
-print(f"  Vocabulario total |V| : {vocab_size} palabras")
-print(f"  Total palabras FAKE   : {total_fake}")
-print(f"  Total palabras REAL   : {total_real}")
-print(f"  Denominador FAKE      : {total_fake} + 1·{vocab_size} = {total_fake + vocab_size}")
-print(f"  Denominador REAL      : {total_real} + 1·{vocab_size} = {total_real + vocab_size}")
+    log_fake = prior_fake
+    log_real = prior_real
 
-print()
-print("─" * 68)
-print(f"  {'PALABRA':<22} {'count FAKE':>10} {'P(p|FAKE)':>12} {'count REAL':>10} {'P(p|REAL)':>12}")
-print("─" * 68)
+    for token in tokens:
+        if token not in modelo["vocabulario"]:
+            continue
+        log_fake += math.log(prob_laplace(token, "FAKE", modelo))
+        log_real += math.log(prob_laplace(token, "REAL", modelo))
 
-for palabra, p_fake, p_real, diferencia in tabla:
-    c_fake = modelo["vocab_fake"][palabra]
-    c_real = modelo["vocab_real"][palabra]
-    print(f"  {palabra:<22} {c_fake:>10} {p_fake:>12.6f} {c_real:>10} {p_real:>12.6f}")
+    m = max(log_fake, log_real)
+    exp_fake = math.exp(log_fake - m)
+    exp_real = math.exp(log_real - m)
 
-print()
-print("─" * 68)
-print("  TOP 5 palabras que más indican FAKE:")
-print("─" * 68)
-for palabra, p_fake, p_real, dif in tabla[:5]:
-    print(f"    {palabra:<20}  P(FAKE)={p_fake:.6f}  P(REAL)={p_real:.6f}  diferencia=+{dif:.6f}")
+    p_fake = exp_fake / (exp_fake + exp_real)
+    p_real = exp_real / (exp_fake + exp_real)
 
-print()
-print("─" * 68)
-print("  TOP 5 palabras que más indican REAL:")
-print("─" * 68)
-for palabra, p_fake, p_real, dif in reversed(tabla[-5:]):
-    print(f"    {palabra:<20}  P(FAKE)={p_fake:.6f}  P(REAL)={p_real:.6f}  diferencia={dif:.6f}")
+    return p_fake, p_real, tokens
 
-print()
-print("─" * 68)
-print("  EJEMPLO PASO A PASO con la palabra 'millones':")
-print("─" * 68)
-ej = "millones"
-c_f = modelo["vocab_fake"][ej]
-c_r = modelo["vocab_real"][ej]
-den_f = total_fake + ALPHA * vocab_size
-den_r = total_real + ALPHA * vocab_size
-print(f"  P('{ej}'|FAKE) = ({c_f} + {ALPHA}) / ({total_fake} + {ALPHA}·{vocab_size})")
-print(f"               = {c_f + ALPHA} / {den_f}")
-print(f"               = {(c_f + ALPHA) / den_f:.6f}")
-print()
-print(f"  P('{ej}'|REAL) = ({c_r} + {ALPHA}) / ({total_real} + {ALPHA}·{vocab_size})")
-print(f"               = {c_r + ALPHA} / {den_r}")
-print(f"               = {(c_r + ALPHA) / den_r:.6f}")
-print()
-print(f"  → 'millones' es {((c_f+1)/den_f) / ((c_r+1)/den_r):.1f}x más probable en FAKE que en REAL")
-print("=" * 68)
+# ── PROGRAMA DE CONSOLA ───────────────────────────────────
+
+C_RESET = "\033[0m"
+C_CYAN = "\033[96m"
+C_GREEN = "\033[92m"
+C_RED = "\033[91m"
+C_YELLOW = "\033[93m"
+C_PURPLE = "\033[95m"
+C_BOLD = "\033[1m"
+
+def analizar_noticia(texto: str, modelo: dict):
+    p_fake, p_real, tokens = predecir_porcentaje(texto, modelo)
+    if not tokens:
+        print(f"  {C_YELLOW}La noticia está vacía o no contiene palabras válidas.{C_RESET}")
+        return
+
+    print(f"\n{C_CYAN}{C_BOLD}  Analizando noticia:\n  '{texto}'{C_RESET}")
+    print(f"{C_PURPLE}─{C_RESET}" * 40)
+    
+    color_resultado = C_GREEN if p_real > 0.50 else C_RED
+    
+    print(f"{color_resultado}{C_BOLD}  > PROBABILIDAD REAL: {p_real * 100:.2f} %{C_RESET}")
+    print(f"{C_PURPLE}─{C_RESET}" * 40)
+
+
+def main():
+    modelo = None
+    archivo_json = "dataset.json"
+
+    while True:
+        print(f"\n{C_CYAN}{C_BOLD}" + "=" * 40)
+        print("      DETECTOR DE NOTICIAS FALSAS")
+        print("=" * 40 + C_RESET)
+        print(f"  {C_GREEN}1.{C_RESET} Entrenar modelo (Cargar archivo)")
+        print(f"  {C_GREEN}2.{C_RESET} Comprobar una noticia")
+        print(f"  {C_RED}3.{C_RESET} Salir")
+        print(f"{C_CYAN}-{C_RESET}" * 40)
+        
+        opcion = input(f"{C_YELLOW}Seleccione una opción: {C_RESET}").strip()
+
+        if opcion == "1":
+            datos = cargar_datos(archivo_json)
+            if not datos:
+                print(f"\n{C_RED}[!] No se pudo cargar '{archivo_json}' o está vacío.{C_RESET}")
+            else:
+                modelo = entrenar(datos)
+                print(f"\n{C_GREEN}[+] Modelo entrenado exitosamente con {len(datos)} noticias.{C_RESET}")
+                print(f"    {C_CYAN}Vocabulario total: {len(modelo['vocabulario'])} palabras.{C_RESET}")
+        elif opcion == "2":
+            if not modelo:
+                print(f"\n{C_RED}[!] Primero debe entrenar el modelo (Opción 1).{C_RESET}")
+            else:
+                texto = input(f"\n{C_YELLOW}Ingrese el texto de la noticia a comprobar:\n> {C_RESET}")
+                analizar_noticia(texto, modelo)
+        elif opcion == "3":
+            print(f"\n{C_RED}Saliendo del programa...{C_RESET}")
+            break
+        else:
+            print(f"\n{C_RED}[!] Opción inválida. Intente nuevamente.{C_RESET}")
+
+if __name__ == "__main__":
+    main()
